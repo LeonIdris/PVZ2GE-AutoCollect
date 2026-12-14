@@ -1,0 +1,12 @@
+{
+  "description": "关卡中自动收集阳光、金币、钻石、叶绿素、幼苗和票券。自动照料当前禅境花园的植物，拾取金币和钻石。花园功能需要开启 JS Modding。无需开启作弊，与免 JS 版二选一。",
+  "version": "1.3.0",
+  "name": "自动收集 · 关卡与花园",
+  "packFormatVersion": 1,
+  "uuid": "autocollect.six.7b84e912",
+  "apiVersion": 2,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
